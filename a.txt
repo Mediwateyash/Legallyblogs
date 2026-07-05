@@ -1,0 +1,34 @@
+C:\yash>javac BullyNode.java
+
+C:\yash>java BullyNode 1
+==================================================
+Starting Bully Node 1
+==================================================
+
+[SERVER] Node 1 listening on port 6401
+-> Received [ELECTION]. Replied OK to step them down.
+>>> [ELECTION] Node 1 is bullying higher nodes...
+-> Sending ELECTION to Node 2
+<- Node 2 replied OK. They are taking over the election.
+
+**************************************************
+**************************************************
+[LEADER ENACTED] Node 2 is the new Coordinator!
+[LEADER ENACTED] Node 2 is the new Coordinator!
+**************************************************
+
+**************************************************
+[LEADER ENACTED] Node 2 is the new Coordinator!
+**************************************************
+
+[BOOT] Node 1 joining network. Checking for coordinator...
+>>> [ELECTION] Node 1 is bullying higher nodes...
+-> Sending ELECTION to Node 2
+<- Node 2 replied OK. They are taking over the election.
+
+**************************************************
+[LEADER ENACTED] Node 2 is the new Coordinator!
+**************************************************
+
+[HEARTBEAT] Pinging Coordinator Node 2...
+-> Coordinator is ALIVE.

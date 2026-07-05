@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+textstat
+scikit-learn
+numpy
+python-multipart
+requests
